@@ -6,6 +6,7 @@ mod gym_worker;
 pub mod neural_network_drawer;
 pub mod verlet_physics_drawer;
 pub mod worker_thread_2;
+pub mod gait;
 
 #[allow(unused)]
 use std::{collections::VecDeque, iter::zip, path::Path};
