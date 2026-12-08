@@ -22,7 +22,7 @@ for trying out new technologies.
     Implementation: [neon-warlord/src/reinforcement_learning/ppo.rs](neon-warlord/src/reinforcement_learning/ppo.rs)
 
 - **Implementation of Rigid Body Simulation with Extended Position Based Dynamics (XPBD) Physics**  
-    Math: [neon-warlord/doc/PBDBodies.pdf](neon-warlord/doc/PBDBodies.pdf) 
+    Math: [neon-warlord/doc/PBDBodies.pdf](neon-warlord/doc/PBDBodies.pdf)  
     Implementation: [neon-warlord/src/physics/xpbd.rs](neon-warlord/src/physics/xpbd.rs) 
 
 - **Forward Rendering Pipeline using WGPU** (Runs local or in the browser using wasm-bindgen)  
