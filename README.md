@@ -2,42 +2,28 @@
 
 # Neon-Warlord
 
-A performance-focused playground project demonstrating advanced systems programming in Rust, spanning machine learning, GPU rendering, physics simulation, and high-performance computing.
+Exploratory software project for reinforcement learning. Featuring a quadruped agent learning to walk through reward based training.
 
 Demo: [https://cryonether.github.io/neon-warlord/](https://cryonether.github.io/neon-warlord/)
 
 ![neon-warlord/doc/demo.png](neon-warlord/doc/demo.png)
 
-## Key Technical Achievements
+## Features
 
-- **Reinforcement Learning from Scratch**  
-  Implemented multiple RL algorithms (PPO, DQN, Q-Learning, NEAT) without relying on external ML frameworks. Built a quadruped agent that learned to walk through reward-based training.  
-  Implementation: [neon-warlord/src/reinforcement_learning/](neon-warlord/src/reinforcement_learning/)
+- **Various Reinforcement Learning Algorithms**  
+  Implemented multiple reinforcement learning algorithms (PPO, DQN, Q-Learning, NEAT) without using external ML frameworks.
 
-- **SIMD-Optimized Neural Network Engine**  
-  Custom neural network with SIMD intrinsics for matrix operations. Includes Adam/SGD optimizers, custom backpropagation, and safetensors export for ecosystem interoperability.  
-    Implementation: [neon-warlord/src/reinforcement_learning/neural_network_simd.rs](neon-warlord/src/reinforcement_learning/neural_network_simd.rs) 
+- **Neural Network**  
+  Implemented of a neural network from scratch, SIMD optimized using the 'wide' crate. 
 
-- **Multithreaded PPO Training Pipeline**  
-  Parallelized reinforcement learning training using worker threads for experience collection and network updates.  
-    Implementation: [neon-warlord/src/reinforcement_learning/ppo.rs](neon-warlord/src/reinforcement_learning/ppo.rs)
+- **Multithreaded PPO Training**   
+  Implemented Proximity Policy Optimization (PPO), an Actor-Critic based reinforcement algorithm with multithreaded experience collection and multithreaded PPO training.
 
-- **GPU Forward Rendering Pipeline (WGPU)**  
-  Modern graphics pipeline with instanced rendering, depth buffering, and WGSL shaders. Runs on native hardware and in the browser via WebAssembly.  
-    Implementation: [forward-renderer/src/forward_renderer.rs](forward-renderer/src/forward_renderer.rs) 
+- **Physics Engine**  
+  Implemented a Rigid body simulation using Extended Position Based Dynamics (XPBD) with iterative constraint solving.
 
-- **Physics Engine with XPBD Solver**  
-  Rigid body simulation using Extended Position Based Dynamics with iterative constraint solving.  
-  Implementation: [neon-warlord/src/physics/xpbd.rs](neon-warlord/src/physics/xpbd.rs)
-
-## Technical Stack
-
-- **Language**: Rust (native + WebAssembly)
-- **Graphics**: WGPU
-- **Performance**: SIMD intrinsics, multithreading, triple buffering
-- **ML/AI**: Custom neural network implementations, reinforcement learning algorithms
-- **Physics**: Numerical methods, iterative solvers
-- **Build**: Cargo, wasm-pack, GitHub Actions CI
+- **Rendering Pipeline**  
+  Implemented a modern graphics pipeline using WGPU. Runs native or in a web browser via WebAssembly.
 
 ## Building
 
