@@ -20,7 +20,7 @@ Demo: [https://cryonether.github.io/neon-warlord/](https://cryonether.github.io/
   Implemented Proximity Policy Optimization (PPO), an Actor-Critic based reinforcement algorithm with multithreaded experience collection and multithreaded PPO training.
 
 - **Physics Engine**  
-  Implemented a Rigid body simulation using Extended Position Based Dynamics (XPBD) with iterative constraint solving.
+  Implemented a rigid body simulation using Extended Position Based Dynamics (XPBD) with iterative constraint solving.
 
 - **Rendering Pipeline**  
   Implemented a modern graphics pipeline using WGPU. Runs native or in a web browser via WebAssembly.
