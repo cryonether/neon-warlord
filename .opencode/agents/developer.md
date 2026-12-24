@@ -1,7 +1,7 @@
 ---
 description: Implements features, fixes bugs, and verifies changes with builds and tests
 mode: all
-model: ollama/qwen4-64k:latest
+# model: ollama/qwen4-64k:latest
 permissions:
   - action: shell
     resource: "git push *"

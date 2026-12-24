@@ -15,6 +15,7 @@ RUN pacman -Syu --noconfirm && \
       ollama \
       typst \
       opencode \
+      fastfetch \
       zsh \
       zsh-autosuggestions \
       zsh-syntax-highlighting \
